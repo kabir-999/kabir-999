@@ -25,7 +25,7 @@
 
 <img src="./assets/l-live.svg" width="100%" alt="03 · Live">
 
-<img src="https://raw.githubusercontent.com/kabir-999/kabir-999/output/live.svg" width="100%" alt="Live GitHub activity: 3D contribution graph for the last 12 months, streaks and languages, updated daily">
+<img src="https://raw.githubusercontent.com/kabir-999/kabir-999/refs/heads/output/live.svg" width="100%" alt="Live GitHub activity: 3D contribution graph for the last 12 months, streaks and languages, updated daily">
 
 <br>
 
