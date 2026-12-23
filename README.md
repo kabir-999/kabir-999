@@ -23,12 +23,18 @@
 
 <br>
 
-<img src="./assets/l-awards.svg" width="100%" alt="03 · Recognition">
+<img src="./assets/l-live.svg" width="100%" alt="03 · Live">
+
+<img src="https://raw.githubusercontent.com/kabir-999/kabir-999/output/live.svg" width="100%" alt="Live GitHub activity: 3D contribution graph for the last 12 months, streaks and languages, updated daily">
+
+<br>
+
+<img src="./assets/l-awards.svg" width="100%" alt="04 · Recognition">
 
 <img src="./assets/awards.svg" width="100%" alt="Smart India Hackathon 2024 Grand Finalist · Coders Arena 2025 Finalist">
 
 <br>
 
-<img src="./assets/l-certs.svg" width="100%" alt="04 · Certificates">
+<img src="./assets/l-certs.svg" width="100%" alt="05 · Certificates">
 
 <a href="https://www.linkedin.com/in/kabir-2005-Mathur/details/certifications/"><img src="./assets/certs.svg" width="100%" alt="Certificates: AWS Machine Learning, AWS Cloud, Generative AI for Data Science (Microsoft, Coursera), Amazon ML Summer School"></a>
