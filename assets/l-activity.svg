@@ -16,4 +16,4 @@
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><text class="lbl" x="0" y="38" fill="#7d8590">05</text><text class="lbl" x="40" y="38" style="fill:#e6edf3">ACTIVITY</text><line x1="162" y1="33" x2="1200" y2="33" stroke="#fff" stroke-opacity=".1"/><circle cx="162" cy="33" r="3" fill="#7ee787" class="tw"/></svg>
+</style><text class="lbl" x="0" y="38" fill="#7d8590">06</text><text class="lbl" x="40" y="38" style="fill:#e6edf3">ACTIVITY</text><line x1="162" y1="33" x2="1200" y2="33" stroke="#fff" stroke-opacity=".1"/><circle cx="162" cy="33" r="3" fill="#7ee787" class="tw"/></svg>

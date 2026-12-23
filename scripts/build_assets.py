@@ -154,7 +154,8 @@ label("l-work.svg", "01", "SELECTED WORK")
 label("l-journey.svg", "02", "JOURNEY")
 label("l-stack.svg", "03", "STACK")
 label("l-awards.svg", "04", "RECOGNITION")
-label("l-activity.svg", "05", "ACTIVITY")
+label("l-certs.svg", "05", "CERTIFICATES")
+label("l-activity.svg", "06", "ACTIVITY")
 
 # ---------------------------------------------------------------- featured projects
 def flow(x, y, steps, w, color):
@@ -283,6 +284,28 @@ for k, (t, s, sub, c) in enumerate(aw):
              f'<text class="m" x="30" y="182" font-size="12" fill="#7d8590">{esc(sub)}</text>')
     body += card(x, 0, 388, H, [(340, 20, 110, c), (40, 220, 80, VIOLET)], inner, rx=22)
 write("awards.svg", svg(W, H, body, "Recognition: SIH 2024 Grand Finalist, Coders Arena 2025 Finalist, Amazon ML Summer School"))
+
+# ---------------------------------------------------------------- certificates
+W, H = 1200, 240
+certs = [("AMAZON WEB SERVICES", ["AWS Machine", "Learning"], AMBER),
+         ("AMAZON WEB SERVICES", ["AWS Cloud"], BLUE),
+         ("MICROSOFT · COURSERA", ["Generative AI for", "Data Science"], CYAN),
+         ("AMAZON", ["Amazon ML", "Summer School"], VIOLET)]
+body = ""
+for k, (issuer, lines, c) in enumerate(certs):
+    x, w = k * 304, 288
+    title = "".join(f'<text class="s" x="26" y="{132 + n*30}" font-size="23" font-weight="700" letter-spacing="-.5" fill="#fff">{esc(t)}</text>'
+                    for n, t in enumerate(lines))
+    inner = (f'<circle class="spin" cx="44" cy="54" r="19" fill="none" stroke="{c}" stroke-opacity=".7" stroke-dasharray="3 4"/>'
+             f'<circle cx="44" cy="54" r="12" fill="{c}" fill-opacity=".2"/>'
+             f'<path d="M44 47 l2.1 4.3 4.7.7 -3.4 3.3 .8 4.7 -4.2-2.2 -4.2 2.2 .8-4.7 -3.4-3.3 4.7-.7z" fill="{c}"/>'
+             f'<text class="m" x="{w-26}" y="58" text-anchor="end" font-size="16" fill="#e6edf3">↗</text>'
+             f'<text class="m" x="26" y="98" font-size="11" letter-spacing="2.5" fill="#7d8590">{esc(issuer)}</text>'
+             + title +
+             f'<line x1="26" y1="{H-46}" x2="{w-26}" y2="{H-46}" stroke="#fff" stroke-opacity=".08"/>'
+             f'<text class="m" x="26" y="{H-22}" font-size="12" fill="{c}">● certified</text>')
+    body += card(x, 0, w, H, [(w - 30, 10, 100, c), (20, H, 80, PINK)], inner, rx=22)
+write("certs.svg", svg(W, H, body, "Certificates: AWS Machine Learning, AWS Cloud, Generative AI for Data Science (Microsoft, Coursera), Amazon ML Summer School"))
 
 # ---------------------------------------------------------------- link buttons (each its own image so each is clickable)
 ICONS = {

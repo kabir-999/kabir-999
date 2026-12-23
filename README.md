@@ -68,11 +68,15 @@
 
 <img src="./assets/awards.svg" width="100%" alt="SIH 2024 Grand Finalist · Coders Arena 2025 Finalist · Amazon ML Summer School">
 
-<p align="center"><sub>certified · AWS Machine Learning · AWS Cloud · Generative AI for Data Science (Microsoft)</sub></p>
+<br>
+
+<img src="./assets/l-certs.svg" width="100%" alt="05 · Certificates">
+
+<a href="https://www.linkedin.com/in/kabir-2005-Mathur/details/certifications/"><img src="./assets/certs.svg" width="100%" alt="Certificates: AWS Machine Learning, AWS Cloud, Generative AI for Data Science (Microsoft, Coursera), Amazon ML Summer School"></a>
 
 <br>
 
-<img src="./assets/l-activity.svg" width="100%" alt="05 · Activity">
+<img src="./assets/l-activity.svg" width="100%" alt="06 · Activity">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kabir-999/kabir-999/output/snake-dark.svg">
