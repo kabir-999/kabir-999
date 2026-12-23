@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="159" height="52" viewBox="0 0 159 52" role="img" aria-label="Portfolio"><style>
 .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.lbl{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;letter-spacing:5px;fill:#7d8590}
+.lbl{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;letter-spacing:5px;fill:#7f9a93}
 .drift{transform-box:fill-box;transform-origin:center;animation:drift 14s ease-in-out infinite alternate}
 .drift2{transform-box:fill-box;transform-origin:center;animation:drift2 18s ease-in-out infinite alternate}
 .tw{animation:tw 2.6s ease-in-out infinite alternate}
+.sp{transform-box:fill-box;transform-origin:center;animation:sp 3.4s ease-in-out infinite}
 .blink{animation:blink 1s steps(1) infinite}
 .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
 .spin{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
-.up{}
 @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-30px) scale(1.15)}100%{transform:translate(-40px,25px) scale(.95)}}
 @keyframes drift2{0%{transform:translate(0,0) scale(1.1)}100%{transform:translate(-70px,35px) scale(.9)}}
-@keyframes tw{from{opacity:.1}to{opacity:.9}}
+@keyframes tw{from{opacity:.1}to{opacity:.95}}
+@keyframes sp{0%,100%{opacity:0;transform:scale(.3) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
 @keyframes blink{50%{opacity:0}}
 @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#16181d"/><stop offset="1" stop-color="#0b0d12"/></linearGradient><linearGradient id="bd" x1="0" x2="1"><stop stop-color="#7c3aed" stop-opacity=".7"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#7c3aed" stop-opacity=".5"/></linearGradient></defs><rect x="1" y="1" width="157" height="50" rx="25.0" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/><g transform="translate(20,16)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#a78bfa" stroke-width="1.6"/><ellipse cx="10" cy="10" rx="3.2" ry="7.5" fill="none" stroke="#a78bfa" stroke-width="1.4"/><line x1="2.5" y1="10" x2="17.5" y2="10" stroke="#a78bfa" stroke-width="1.4"/></g><text class="s" x="50" y="31.5" font-size="15" font-weight="600" fill="#fff">Portfolio</text></svg>
+</style><defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0c2420"/><stop offset="1" stop-color="#061412"/></linearGradient><linearGradient id="bd" x1="0" x2="1"><stop stop-color="#d8c29c" stop-opacity=".8"/><stop offset=".5" stop-color="#f3e7cf" stop-opacity=".12"/><stop offset="1" stop-color="#d8c29c" stop-opacity=".55"/></linearGradient></defs><rect x="1" y="1" width="157" height="50" rx="25.0" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/><g transform="translate(20,16)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#d8c29c" stroke-width="1.6"/><ellipse cx="10" cy="10" rx="3.2" ry="7.5" fill="none" stroke="#d8c29c" stroke-width="1.4"/><line x1="2.5" y1="10" x2="17.5" y2="10" stroke="#d8c29c" stroke-width="1.4"/></g><text class="s" x="50" y="31.5" font-size="15" font-weight="600" fill="#f7f0e1">Portfolio</text><path class="sp" d="M141,8 L141.88,11.12 L145,12 L141.88,12.88 L141,16 L140.12,12.88 L137,12 L140.12,11.12 Z" fill="#fff" style="animation-delay:-0.0s"/></svg>
