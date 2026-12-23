@@ -78,14 +78,35 @@ def glitter(w, h, seed, dots=None, glints=None):
 _uid = [0]
 
 
+def blob(x, y, w, h, cx, cy, r, c, seed):
+    """A glow that wanders on its own random path around the card. x, y and size each loop on a
+    different duration, so the motion never visibly repeats. (cx, cy) is relative to the card."""
+    rnd = random.Random(seed)
+    sx, sy = x + cx, y + cy
+
+    def path(start, lo, hi, n=5):
+        pts = [start] + [lo + rnd.random() * (hi - lo) for _ in range(n)] + [start]
+        return ";".join(f"{v:.0f}" for v in pts), len(pts)
+
+    def anim(attr, values, n, dur):
+        kt = ";".join(f"{k/(n-1):.3f}" for k in range(n))
+        ks = ";".join([".45 0 .55 1"] * (n - 1))
+        return (f'<animate attributeName="{attr}" values="{values}" keyTimes="{kt}" calcMode="spline" '
+                f'keySplines="{ks}" dur="{dur:.1f}s" begin="-{rnd.random()*dur:.1f}s" repeatCount="indefinite"/>')
+
+    xv, nx = path(sx, x + w * .05, x + w * .95)
+    yv, ny = path(sy, y + h * .05, y + h * .95)
+    rv, nr = path(r, r * .75, r * 1.3, 3)
+    return (f'<circle cx="{sx}" cy="{sy}" r="{r}" fill="{c}">'
+            + anim("cx", xv, nx, rnd.uniform(16, 26)) + anim("cy", yv, ny, rnd.uniform(12, 20))
+            + anim("r", rv, nr, rnd.uniform(8, 14)) + '</circle>')
+
+
 def card(x, y, w, h, blobs, inner="", rx=26):
     """Rounded deep-teal card with drifting teal/cream glows and white glitter behind its content."""
     _uid[0] += 1
     i = _uid[0]
-    b = "".join(
-        f'<circle class="{"drift" if k % 2 == 0 else "drift2"}" style="animation-delay:-{k*3}s" '
-        f'cx="{cx}" cy="{cy}" r="{r}" fill="{c}"/>'
-        for k, (cx, cy, r, c) in enumerate(blobs))
+    b = "".join(blob(x, y, w, h, cx, cy, r, c, seed=i * 10 + k) for k, (cx, cy, r, c) in enumerate(blobs))
     return (f'<defs><clipPath id="c{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}"/></clipPath>'
             f'<filter id="f{i}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>'
             f'<radialGradient id="v{i}" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/>'
