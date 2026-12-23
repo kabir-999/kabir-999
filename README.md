@@ -1,64 +1,82 @@
-<img src="./assets/header.svg" width="100%" alt="Kabir Mathur, AI/ML engineer">
+<a href="https://kabir999.vercel.app"><img src="./assets/hero.svg" width="100%" alt="kabir mathur — AI/ML engineer: computer vision, multimodal AI, on-device RAG, full-stack"></a>
+
+<img src="./assets/bento.svg" width="100%" alt="About: teaching machines to see and hear. Now: multimodal AI research engineer at L&T. Based in Mumbai, CSE (Data Science) at DJSCE '27.">
 
 <p align="center">
-<a href="https://linkedin.com/in/kabir-2005-Mathur"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://kabir999.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="mailto:mathurkabir336@gmail.com"><img src="https://img.shields.io/badge/Email-EA4C89?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/kabir-999"><img src="./assets/btn-github.svg" height="44" alt="GitHub"></a>
+<a href="https://linkedin.com/in/kabir-2005-Mathur"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://kabir999.vercel.app"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+<a href="mailto:mathurkabir336@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email"></a>
 </p>
 
-<img src="./assets/h-about.svg" width="100%" alt="whoami">
+<br>
 
-I'm **Kabir**, a B.Tech Computer Science and Engineering (Data Science) student at **DJSCE, Mumbai** (2023–2027), with Honours in Financial Computing. I build AI that works outside the notebook: on live cameras, on microphones and fully offline on an iPad.
-
-- 🔭 Now: Multimodal AI Research Engineer at **Larsen & Toubro Precision Engineering and Systems**
-- 👁️ I work on computer vision, multimodal learning, NLP and RAG
-- 🤝 Happy to collaborate on applied AI and research
-
-<img src="./assets/h-projects.svg" width="100%" alt="Projects">
-
-<a href="https://github.com/kabir-999/ShelfSight"><img src="./assets/shelfsight.svg" width="100%" alt="ShelfSight"></a>
-
-<a href="https://github.com/kabir-999/SafeOps"><img src="./assets/safeops.svg" width="100%" alt="SafeOps"></a>
-
-**Also built**
-
-| | Project | What it does |
-|:-:|---|---|
-| 🛸 | Multimodal C-UAS detection | Acoustic CRNN plus YOLO11s and ViT to tell drones from birds |
-| 📚 | TabRAG | Offline iPad RAG: llama.cpp, Qwen2.5-1.5B, FAISS + BM25 + RRF over 475 chunks |
-| 👓 | Assistive smart glasses | Scene understanding, object, text and face recognition for visually impaired users |
-| 📱 | Text-to-Android builder | Generates apps from prompts, with an in-browser emulator |
-| 🪪 | Face anti-spoofing | ViT trained on 60,000+ images, 88% liveness accuracy |
-
-<img src="./assets/h-journey.svg" width="100%" alt="Experience">
-
-<img src="./assets/timeline.svg" width="100%" alt="Experience timeline">
-
-<img src="./assets/h-tools.svg" width="100%" alt="Toolbox">
+<img src="./assets/l-work.svg" width="100%" alt="01 · Selected work">
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-<img src="https://img.shields.io/badge/Hugging_Face-B7791F?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<a href="https://github.com/kabir-999/ShelfSight"><img src="./assets/p-shelfsight.svg" width="49%" alt="ShelfSight: point a camera at a bookshelf, get a priced listing"></a>
+<a href="https://github.com/kabir-999/SafeOps"><img src="./assets/p-safeops.svg" width="49%" alt="SafeOps: spots missing safety gear and raises the alarm"></a>
+</p>
+<p align="center">
+<a href="https://github.com/kabir-999/drone"><img src="./assets/p-cuas.svg" width="49%" alt="Multimodal C-UAS: drone vs bird detection from sound and sight"></a>
+<a href="https://kabir999.vercel.app"><img src="./assets/p-tabrag.svg" width="49%" alt="TabRAG: offline RAG on an iPad"></a>
+</p>
+<p align="center">
+<a href="https://github.com/kabir-999/Perry"><img src="./assets/p-perry.svg" width="49%" alt="Perry: web security scanner"></a>
+<a href="https://github.com/kabir-999/Payment_ledger_system"><img src="./assets/p-chainpay.svg" width="49%" alt="ChainPay: tamper-proof payment ledger"></a>
 </p>
 
-<img src="./assets/h-awards.svg" width="100%" alt="Recognition">
+<details>
+<summary><b>More builds</b> &nbsp;·&nbsp; <sub>click to expand</sub></summary>
+<br>
 
-<img src="./assets/trophies.svg" width="100%" alt="Awards">
+| Project | What it does | Stack |
+|---|---|---|
+| [**Face anti-spoofing**](https://github.com/kabir-999/anti_spoofing) | Real-time face recognition and liveness checks for KYC; ViT on 60,000+ images, 88% accuracy | ViT · OpenCV · PyTorch |
+| **Assistive smart glasses** | Real-time scene understanding, object, text and face recognition for visually impaired users | Qwen-2.5 · YOLO · EasyOCR |
+| **Text-to-Android builder** | Generates Android apps from a prompt, with an in-browser emulator to test them | LLMs · web |
+| [**Twinformer**](https://github.com/kabir-999/Twinformer) · [**EcoVision**](https://github.com/kabir-999/EcoVision) · [**MatchZero**](https://github.com/kabir-999/MatchZero) | Smaller experiments | Python · C++ |
 
-Certificates: AWS Machine Learning · AWS Cloud · Generative AI for Data Science (Microsoft, Coursera)
+</details>
 
-<img src="./assets/h-snake.svg" width="100%" alt="Contribution snake">
+<details>
+<summary><b>How I build</b> &nbsp;·&nbsp; <sub>click to expand</sub></summary>
+<br>
 
-<img src="https://raw.githubusercontent.com/kabir-999/kabir-999/output/snake.svg" width="100%" alt="Contribution snake">
+- **Off the notebook.** Everything above runs on a live camera, a microphone, a phone or an iPad, not just in Colab.
+- **Measure it.** ShelfSight went from reading 2 of 8 stacked spines to 7 of 8, and price lookup went from 27 s to 4 s, with 82 tests behind it.
+- **Real data over guesses.** Prices come from live eBay and Google Shopping listings, not LLM estimates.
+- **Ship end to end.** Model, API, frontend and the alert that reaches a human.
+
+</details>
+
+<br>
+
+<img src="./assets/l-journey.svg" width="100%" alt="02 · Journey">
+
+<img src="./assets/journey.svg" width="100%" alt="Jun 2025 AI/ML intern at K2S2 Digistrat · Sep 2025 founding AI engineer at Meera AI · Jul 2026 multimodal AI research engineer at Larsen & Toubro">
+
+<br>
+
+<img src="./assets/l-stack.svg" width="100%" alt="03 · Stack">
+
+<img src="./assets/stack.svg" width="100%" alt="Python, Java, C, SQL, PyTorch, TensorFlow, Hugging Face, OpenCV, YOLO, FAISS, llama.cpp, Pinecone, FastAPI, Flask, Spring Boot, React, Next.js, Docker, AWS, Kafka, Airflow, PySpark, PostgreSQL, MongoDB, Firebase">
+
+<br>
+
+<img src="./assets/l-awards.svg" width="100%" alt="04 · Recognition">
+
+<img src="./assets/awards.svg" width="100%" alt="SIH 2024 Grand Finalist · Coders Arena 2025 Finalist · Amazon ML Summer School">
+
+<p align="center"><sub>certified · AWS Machine Learning · AWS Cloud · Generative AI for Data Science (Microsoft)</sub></p>
+
+<br>
+
+<img src="./assets/l-activity.svg" width="100%" alt="05 · Activity">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kabir-999/kabir-999/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/kabir-999/kabir-999/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
+
+<p align="center"><sub>› always building · mumbai, india</sub></p>
