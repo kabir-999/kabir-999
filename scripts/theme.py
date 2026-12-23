@@ -103,9 +103,13 @@ def card(x, y, w, h, blobs, inner="", rx=26):
     """Rounded deep-teal card with drifting teal/cream glows and white glitter behind its content."""
     _uid[0] += 1
     i = _uid[0]
-    b = "".join(blob(x, y, w, h, cx, cy, r, c, seed=i * 10 + k) for k, (cx, cy, r, c) in enumerate(blobs))
+    # blob radii and blur are tuned for a 400px-tall card; shrink both for smaller cards
+    scale = min(1, min(w, h) / 400)
+    blur = max(20, round(55 * scale))
+    b = "".join(blob(x, y, w, h, cx, cy, max(30, round(r * scale)), c, seed=i * 10 + k)
+                for k, (cx, cy, r, c) in enumerate(blobs))
     return (f'<defs><clipPath id="c{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}"/></clipPath>'
-            f'<filter id="f{i}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>'
+            f'<filter id="f{i}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="{blur}"/></filter>'
             f'<radialGradient id="v{i}" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/>'
             f'<stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></defs>'
             f'<g clip-path="url(#c{i})"><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{BASE}"/>'
